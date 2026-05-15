@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "centralindia"
+    },
+    "namePrefix": {
+      "value": "arcsql-demo"
+    },
+    "adminUsername": {
+      "value": "sqladmin"
+    },
+    "vmSize": {
+      "value": "Standard_D4s_v5"
+    },
+    "vmName": {
+      "value": "arcsqldemo01"
+    },
+    "allowedRdpSourceIp": {
+      "value": "REPLACE_WITH_YOUR_PUBLIC_IP/32"
+    },
+    "adminPassword": {
+      "value": "REPLACE_OR_PASS_VIA_CLI_-_DO_NOT_COMMIT"
+    }
+  }
+}

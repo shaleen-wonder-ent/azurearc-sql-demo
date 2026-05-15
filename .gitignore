@@ -1,0 +1,19 @@
+# Local
+*.local.json
+*.secrets.json
+*.pfx
+*.pem
+
+# Bicep build output
+*.bicep.json
+infra/**/*.json
+!infra/main.parameters.json
+
+# OS / editor
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Deployment artifacts
+deployments/
+*.log
