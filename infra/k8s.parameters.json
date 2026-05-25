@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "centralindia"
+    },
+    "namePrefix": {
+      "value": "arcsql-demo"
+    },
+    "adminUsername": {
+      "value": "k8sadmin"
+    },
+    "vmSize": {
+      "value": "Standard_B2s"
+    },
+    "vmName": {
+      "value": "arck8sdemo01"
+    },
+    "allowedSshSourceIp": {
+      "value": "REPLACE_WITH_YOUR_PUBLIC_IP/32"
+    },
+    "sshPublicKey": {
+      "value": "REPLACE_WITH_CONTENTS_OF_YOUR_ID_ED25519_PUB"
+    }
+  }
+}

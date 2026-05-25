@@ -1,0 +1,262 @@
+<mxfile host="65bd71144e">
+    <diagram name="Reference Architecture - AUM" id="ref-arch">
+        <mxGraphModel dx="2169" dy="1094" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1180" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" value="AUM-Centric Patch Management — Reference Architecture" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="10" width="1820" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="customer" value="Customer Network (On-prem + Multi-cloud)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;dashed=1;strokeWidth=2;verticalAlign=top;fontSize=14;fontStyle=1;fontColor=#333333;spacingTop=8;align=left;spacingLeft=20;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="70" width="780" height="980" as="geometry"/>
+                </mxCell>
+                <mxCell id="azure" value="Microsoft Azure Tenant" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EFF6FC;strokeColor=#1976D2;dashed=1;strokeWidth=2;verticalAlign=top;fontSize=14;fontStyle=1;fontColor=#1976D2;spacingTop=8;align=left;spacingLeft=20;" parent="1" vertex="1">
+                    <mxGeometry x="860" y="70" width="1000" height="980" as="geometry"/>
+                </mxCell>
+                <mxCell id="winIcon" value="" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#0078D4;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.virtual_machine;" parent="1" vertex="1">
+                    <mxGeometry x="130" y="150" width="64" height="64" as="geometry"/>
+                </mxCell>
+                <mxCell id="winLbl" value="Windows Server&#xa;(Arc-enabled)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="220" width="160" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="linIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#0078D4;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.virtual_machine;" parent="1" vertex="1">
+                    <mxGeometry x="130" y="320" width="64" height="64" as="geometry"/>
+                </mxCell>
+                <mxCell id="linLbl" value="Linux Server&#xa;(Arc-enabled)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="390" width="160" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="sqlIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#0078D4;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.sql_database_server;" parent="1" vertex="1">
+                    <mxGeometry x="130" y="490" width="64" height="64" as="geometry"/>
+                </mxCell>
+                <mxCell id="sqlLbl" value="SQL Server&#xa;(Arc-enabled)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="560" width="160" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="serverGroup" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#1976D2;dashed=1;strokeWidth=1;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="130" width="200" height="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="psl" value="Patch Source Layer" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=13;fillColor=#FFF9E6;strokeColor=#B8860B;dashed=1;spacingTop=10;align=left;spacingLeft=20;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="700" width="480" height="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="wsusIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#FFB900;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.server;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="755" width="48" height="48" as="geometry"/>
+                </mxCell>
+                <mxCell id="wsusLbl" value="WSUS /&#xa;Microsoft Update" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="330" y="810" width="130" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="mccIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#FFB900;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.cdn;" parent="1" vertex="1">
+                    <mxGeometry x="530" y="755" width="48" height="48" as="geometry"/>
+                </mxCell>
+                <mxCell id="mccLbl" value="Microsoft&#xa;Connected Cache" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="490" y="810" width="130" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="reposIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#FFB900;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.storage_accounts;" parent="1" vertex="1">
+                    <mxGeometry x="690" y="755" width="48" height="48" as="geometry"/>
+                </mxCell>
+                <mxCell id="reposLbl" value="Linux Repos&#xa;(RHUI / SUSE /&#xa;apt / yum)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="640" y="810" width="150" height="48" as="geometry"/>
+                </mxCell>
+                <mxCell id="pslNote" value="Servers pull binaries directly from these sources.&#xa;Patch content does NOT traverse Azure Update Manager." style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontStyle=2;fontColor=#7A5C00;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="940" width="440" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="entraIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#0078D4;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.azure_active_directory;" parent="1" vertex="1">
+                    <mxGeometry x="930" y="130" width="48" height="48" as="geometry"/>
+                </mxCell>
+                <mxCell id="entraLbl" value="Microsoft Entra ID" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="880" y="180" width="150" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="policyIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#0078D4;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.policy;" parent="1" vertex="1">
+                    <mxGeometry x="1140" y="130" width="48" height="48" as="geometry"/>
+                </mxCell>
+                <mxCell id="policyLbl" value="Azure Policy" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="1090" y="180" width="150" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="defenderIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#0078D4;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.azure_defender;" parent="1" vertex="1">
+                    <mxGeometry x="1350" y="130" width="48" height="48" as="geometry"/>
+                </mxCell>
+                <mxCell id="defenderLbl" value="Defender for Servers&#xa;(optional)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontStyle=1;fontColor=#666666;" parent="1" vertex="1">
+                    <mxGeometry x="1290" y="180" width="170" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="ctrlGroup" value="Supporting controls" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#888888;dashed=1;dashPattern=2 2;strokeWidth=1;verticalAlign=top;fontSize=11;fontStyle=2;fontColor=#888888;spacingTop=2;align=left;spacingLeft=10;" parent="1" vertex="1">
+                    <mxGeometry x="890" y="110" width="540" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="aumIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#FFFFFF;strokeColor=#0078D4;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.automation_accounts;" parent="1" vertex="1">
+                    <mxGeometry x="1138" y="290" width="64" height="64" as="geometry"/>
+                </mxCell>
+                <mxCell id="aumBox" value="" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#0078D4;strokeColor=#005A9E;strokeWidth=3;" parent="1" vertex="1">
+                    <mxGeometry x="980" y="280" width="380" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="aumTitle" value="Azure Update Manager" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry x="990" y="365" width="360" height="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="aumSub" value="Orchestrator only — does NOT host patches" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontStyle=2;fontColor=#E6F2FB;" parent="1" vertex="1">
+                    <mxGeometry x="990" y="395" width="360" height="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="mcfgIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#0078D4;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.scheduler;" parent="1" vertex="1">
+                    <mxGeometry x="1660" y="295" width="40" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="mcfgLbl" value="Maintenance Configurations&#xa;+ Dynamic Scope&#xa;(1000 / 50 / 50 limits)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8860B;dashed=1;fontSize=11;verticalAlign=middle;align=center;" parent="1" vertex="1">
+                    <mxGeometry x="1530" y="340" width="300" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="argIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#0078D4;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.resource_graph_explorer;" parent="1" vertex="1">
+                    <mxGeometry x="1148" y="540" width="48" height="48" as="geometry"/>
+                </mxCell>
+                <mxCell id="argBox" value="" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#0078D4;strokeColor=#005A9E;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="1050" y="530" width="240" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="argTitle" value="Azure Resource Graph" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1;fontColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry x="1050" y="598" width="240" height="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="argSub" value="Canonical AUM data plane" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontStyle=2;fontColor=#E6F2FB;" parent="1" vertex="1">
+                    <mxGeometry x="1050" y="625" width="240" height="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="argAnno" value="ARG retention&#xa;• patchassessmentresources — 7 days&#xa;• patchinstallationresources — 30 days&#xa;&#xa;For &gt;30-day history: continuous export&#xa;to PatchInstall_CL via Logic App / Function" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#888888;dashed=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=12;" parent="1" vertex="1">
+                    <mxGeometry x="1340" y="530" width="350" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="lawIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#107C10;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.log_analytics_workspaces;" parent="1" vertex="1">
+                    <mxGeometry x="930" y="800" width="48" height="48" as="geometry"/>
+                </mxCell>
+                <mxCell id="lawLbl" value="Log Analytics Workspace&#xa;(Day-0 backfill only — LegacyPatchHistory_CL)&#xa;NOT on AUM data path" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#107C10;dashed=1;dashPattern=1 4;strokeWidth=2;fontSize=11;verticalAlign=middle;align=left;spacingLeft=12;fontColor=#107C10;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="990" y="800" width="380" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="wbIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#107C10;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.workbooks;" parent="1" vertex="1">
+                    <mxGeometry x="1440" y="800" width="48" height="48" as="geometry"/>
+                </mxCell>
+                <mxCell id="wbLbl" value="Azure Monitor Workbooks /&#xa;Power BI (optional reporting)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#107C10;dashed=1;dashPattern=1 4;strokeWidth=2;fontSize=11;verticalAlign=middle;align=left;spacingLeft=12;fontColor=#107C10;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="1500" y="800" width="320" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="arcGwIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E65100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.azure.private_link;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="295" width="40" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="arcGwLbl" value="Restrictive networks:&#xa;Azure Arc Gateway (~7 FQDNs)&#xa;or Arc Private Link Scope" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;dashed=1;fontSize=11;verticalAlign=middle;align=center;fontColor=#7A3500;" parent="1" vertex="1">
+                    <mxGeometry x="650" y="234" width="220" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="cp1" style="endArrow=classic;html=1;rounded=0;strokeColor=#1976D2;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" parent="1" source="winIcon" target="aumBox" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="500" y="182"/>
+                            <mxPoint x="500" y="320"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="cp2" style="endArrow=classic;html=1;rounded=0;strokeColor=#1976D2;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" parent="1" source="linIcon" target="aumBox" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="500" y="352"/>
+                            <mxPoint x="500" y="360"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="cp3" style="endArrow=classic;html=1;rounded=0;strokeColor=#1976D2;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" parent="1" source="sqlIcon" target="aumBox" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="500" y="522"/>
+                            <mxPoint x="500" y="400"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="cpLbl" value="Control plane — TCP 443 outbound&#xa;(orchestration only)" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=11;fontColor=#1976D2;fontStyle=1;strokeColor=#1976D2;" parent="1" vertex="1">
+                    <mxGeometry x="380" y="335" width="240" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="pc1" style="endArrow=classic;html=1;rounded=0;strokeColor=#D35400;strokeWidth=3;dashed=1;dashPattern=8 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" parent="1" source="winIcon" target="wsusIcon" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="162" y="680"/>
+                            <mxPoint x="394" y="680"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="pc2" style="endArrow=classic;html=1;rounded=0;strokeColor=#D35400;strokeWidth=3;dashed=1;dashPattern=8 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" parent="1" source="linIcon" target="mccIcon" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="554" y="352"/>
+                            <mxPoint x="554" y="680"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="pc3" style="endArrow=classic;html=1;rounded=0;strokeColor=#D35400;strokeWidth=3;dashed=1;dashPattern=8 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" parent="1" source="sqlIcon" target="reposIcon" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="714" y="522"/>
+                            <mxPoint x="714" y="680"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="pcLbl" value="Patch content path (no AUM traffic)" style="text;html=1;strokeColor=#D35400;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=11;fontColor=#D35400;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="650" width="240" height="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="aumArg" style="endArrow=classic;html=1;rounded=0;strokeColor=#1976D2;strokeWidth=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="aumBox" target="argBox" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aumArgLbl" value="Assessments + install&#xa;results emitted to ARG" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=11;fontColor=#1976D2;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="1230" y="455" width="200" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="argLaw" style="endArrow=classic;html=1;rounded=0;strokeColor=#107C10;strokeWidth=2;dashed=1;dashPattern=1 4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" parent="1" source="argBox" target="lawIcon" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="argWb" style="endArrow=classic;html=1;rounded=0;strokeColor=#107C10;strokeWidth=2;dashed=1;dashPattern=1 4;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" parent="1" source="argBox" target="wbIcon" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="entraAum" style="endArrow=open;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;dashed=1;dashPattern=2 2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.2;entryY=0;entryDx=0;entryDy=0;" parent="1" source="entraIcon" target="aumBox" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="policyAum" style="endArrow=open;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;dashed=1;dashPattern=2 2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="policyIcon" target="aumBox" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="defAum" style="endArrow=open;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;dashed=1;dashPattern=2 2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.8;entryY=0;entryDx=0;entryDy=0;" parent="1" source="defenderIcon" target="aumBox" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aumMcfg" style="endArrow=none;html=1;rounded=0;strokeColor=#B8860B;strokeWidth=1;dashed=1;dashPattern=2 2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="aumBox" target="mcfgLbl" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="argAnnoLine" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;dashed=1;dashPattern=2 2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="argBox" target="argAnno" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="arcGwLine" style="endArrow=none;html=1;rounded=0;strokeColor=#E65100;strokeWidth=1;dashed=1;dashPattern=2 2;" parent="1" source="arcGwLbl" target="aumBox" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="legendBox" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#999999;strokeWidth=1;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="1070" width="1820" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="legTitle" value="Legend" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=13;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="1078" width="120" height="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="legBlueLine" style="endArrow=classic;html=1;strokeColor=#1976D2;strokeWidth=3;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="60" y="1120" as="sourcePoint"/>
+                        <mxPoint x="150" y="1120" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="legBlue" value="BLUE solid = AUM control plane (Arc agent → Azure, outbound TCP 443)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="160" y="1105" width="600" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="legOrangeLine" style="endArrow=classic;html=1;strokeColor=#D35400;strokeWidth=3;dashed=1;dashPattern=8 4;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="780" y="1120" as="sourcePoint"/>
+                        <mxPoint x="870" y="1120" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="legOrange" value="ORANGE dashed = Patch content (server → WSUS / MCC / repos — separate from AUM)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="880" y="1105" width="700" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="legGreenLine" style="endArrow=classic;html=1;strokeColor=#107C10;strokeWidth=2;dashed=1;dashPattern=1 4;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="60" y="1148" as="sourcePoint"/>
+                        <mxPoint x="150" y="1148" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="legGreen" value="GREEN dotted = optional / supplementary export (LAW backfill, Workbooks, Power BI)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="160" y="1133" width="650" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="legGreyLine" style="endArrow=open;html=1;strokeColor=#888888;strokeWidth=1;dashed=1;dashPattern=2 2;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="780" y="1148" as="sourcePoint"/>
+                        <mxPoint x="870" y="1148" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="legGrey" value="GREY dotted = supporting controls (Entra ID, Azure Policy, Defender for Servers)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="880" y="1133" width="700" height="30" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

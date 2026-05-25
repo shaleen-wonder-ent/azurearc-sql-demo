@@ -8,6 +8,7 @@
 *.bicep.json
 infra/**/*.json
 !infra/main.parameters.json
+!infra/k8s.parameters.json
 
 # OS / editor
 .vscode/
